@@ -21,24 +21,35 @@ Email: lefebvre.william82@gmail.com
 
 ## Professional Experience
 
-### University of Craiova - Software Programmer Intern (2025)
-Description: Designed and developed a multi-agent urban traffic simulation in Python using Mesa, NetworkX, and real-world OpenStreetMap road networks.
+### University of Craiova — Software Developer Intern (2025)
 
-Implemented vehicle and pedestrian agents with different driving behaviors, traffic rules, collision detection, and simulation statistics. Built an interactive Streamlit interface to visualize traffic conditions, monitor agent movements, and control simulation execution.
+Description: Designed and developed a multi-agent urban traffic simulation in Python as part of a research project investigating road user behavior, traffic safety, and the impact of crisis situations on urban mobility.
+
+Designed and refactored a modular object-oriented architecture with an extensible rule engine separating traffic rules from agent behavior to improve code maintainability.
+
+Constructed road and pedestrian networks using real-world OpenStreetMap data and NetworkX. Implemented vehicle and pedestrian agents with distinct behavioral profiles, physical movement models, and traffic rules.
+
+Developed an icy-road crisis scenario using probabilistic modeling of vehicle traction loss and pedestrian slipping. Implemented collision detection and collected simulation metrics to evaluate driver awareness, speed reduction, increased safety distances, and road sanding. Simulation results showed limited improvements from behavioral adjustments, with road sanding providing the greatest reduction in collisions.
+
+Developed an interactive Streamlit dashboard for real-time simulation visualization, statistical analysis, and execution controls. Managed source code using Git and GitHub, following the Conventional Commits specification.
 
 Technologies: Python, Mesa, NetworkX, OpenStreetMap, Streamlit, NumPy, Matplotlib
 
 Repository: [Multi-Agent Traffic Simulation](https://github.com/ZenkoLespadon/Multi-Agent-Traffic-Sim)
 
-### MDSL — Software Programmer Intern (2024)
+### MDSL — Full-Stack Developer Intern (2024)
 
-Description: MDSL — Software Developer Intern (2024)
+Description: Developed new features and modernized core modules of a SaaS platform designed to help healthcare practitioners manage their daily activities, including business statistics, reminders, notifications, and appointment scheduling.
 
-Description: Maintained and enhanced an existing SaaS platform for healthcare practitioners, primarily focusing on backend development with PHP and MySQL, alongside frontend development using JavaScript, HTML, and CSS.
+Refactored legacy PHP code, developed and improved REST API endpoints, and created reusable components. Implemented asynchronous content loading using AJAX and jQuery to reduce unnecessary page reloads, redundant code, and server requests.
 
-Developed and improved application features, REST API endpoints, forms, and database interactions. Optimized SQL queries to improve performance and worked with Git and code reviews to ensure code quality and reliable integration of changes.
+Developed dynamic reminder management features, including creation, editing, deletion, and notification settings, with database synchronization and responsive interfaces for desktop, tablet, and mobile devices.
 
-Technologies: PHP, MySQL, JavaScript, HTML, CSS
+Improved appointment notification business logic for practitioners working across multiple practice locations. Implemented location-based notification filtering, automatic removal of alerts related to past appointments, and accurate notification counters. Improved automated email and SMS delivery logic to prevent late appointment reminders and confirmations.
+
+Adapted SQL queries, resolved HTML identifier conflicts between dynamically loaded components, corrected existing bugs, and performed manual functional testing covering standard and edge cases. Used Git for version control and participated in code reviews to improve code quality and maintainability.
+
+Technologies: PHP, MySQL, JavaScript, jQuery, AJAX, REST APIs, HTML, CSS, Git
 
 ## Personal Projects
 
@@ -70,12 +81,20 @@ Repository: [Saber-Kingdoms](https://github.com/ZenkoLespadon/Saber-Kingdoms)
 
 During my academic journey, I completed several SAE projects (Situation d'Apprentissage et d'Évaluation - Learning and Assessment Situations). These projects allowed me to apply technical skills through practical academic projects, individually or in groups, across software development, databases, networking, artificial intelligence, and deployment.
 
-### SAE 5.01 – 6.01 | Offline RAG Chatbot for La Poste (2024–2025)
-Description: Designed and developed an offline Retrieval-Augmented Generation (RAG) chatbot for La Poste, enabling users to query internal documents using locally hosted AI models.
+### SAE 5.01 – 6.01 — RAGAdmin: Offline RAG Chatbot for La Poste (2024–2025)
 
-Implemented a document retrieval and generation pipeline using LangChain, Transformers and ChromaDB. Integrated the system into a React/Node.js web interface and automated deployment on Ubuntu Server using Jenkins.
+Description: Developed an offline Retrieval-Augmented Generation (RAG) chatbot as part of a team project for La Poste, enabling IT administrators to query internal technical documentation and troubleshoot first-level incidents without relying on external AI services.
 
-Technologies: Python, LangChain, Transformers, ChromaDB, React, Node.js, Jenkins, Ubuntu Server
+Developed the text generation pipeline using LangChain, Hugging Face Transformers, and Llama 3.1 8B Instruct. Implemented context-enriched prompts to generate responses based on retrieved documentation.
+
+Implemented the document processing pipeline, including text extraction, chunking, vector embeddings using Sentence Transformers, and semantic search with ChromaDB. Integrated the LLM and document retrieval services through a REST API using FastAPI.
+
+Contributed to the development of the React/Node.js web interface and its integration with the RAG backend. Developed deployment scripts for the LLM and automated its deployment on Ubuntu Server through a Jenkins CI/CD pipeline within a restricted offline environment.
+
+Worked within an Agile team of six developers using Git, Jira, and Confluence.
+
+Technologies: Python, LangChain, Transformers, Llama 3.1, Sentence Transformers, ChromaDB, FastAPI, React, Node.js, Jenkins, Ubuntu Server, Git
+
 Repository: [RAGAdmin](https://github.com/ZenkoLespadon/RAGAdmin-Kamoulox)
 
 ### SAE 3.01 – 4.01 | TemporalIT Escape Game (2023–2024)
