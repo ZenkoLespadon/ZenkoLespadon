@@ -55,9 +55,11 @@ Technologies: PHP, MySQL, JavaScript, jQuery, AJAX, REST APIs, HTML, CSS, Git
 
 ### Kafka Real-Time Delivery Operations Platform
 
-Description: Development of a real-time delivery simulation platform using Kafka, with GPS event streaming, Kafka Streams delay aggregation, Redis live state, PostgreSQL/PostGIS history, WebSocket updates, and a Next.js/Leaflet operations dashboard.
+Description: Development of a real-time delivery monitoring platform that simulates 10 drivers delivering 50 parcels across Toulouse. The project uses three Spring Boot microservices and an Angular dashboard to track driver positions, delivery progress, and estimated delays.
 
-Technologies: Java 21, Spring Boot, Kafka, Kafka Streams, Redis, PostgreSQL/PostGIS, WebSocket, Next.js, React, Docker Compose, Testcontainers
+The platform processes GPS events with Kafka and uses Kafka Streams to detect recurring delays. It handles invalid, duplicate, and out-of-order events, and restores missed GPS positions from PostGIS when the dashboard reconnects. Integration tests with Testcontainers verify Kafka processing and position storage.
+
+Technologies: Java 21, Spring Boot, Kafka, Kafka Streams, Redis, PostgreSQL/PostGIS, TypeScript, Angular, Leaflet, WebSocket, OSRM, Docker Compose, Testcontainers
 
 Repository: [Kafka Real-Time Delivery Operations Platform](https://github.com/ZenkoLespadon/kafka-delivery-operations-platform)
 
